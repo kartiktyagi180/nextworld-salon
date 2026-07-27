@@ -17,7 +17,7 @@ export default function WhyChooseUs() {
           <div className="flex items-center justify-center gap-3 mb-6">
             <div className="luxury-divider" />
             <span className="text-[#C9A96E] tracking-[0.3em] uppercase text-sm font-body">
-              Why Next World
+              Why Next World?
             </span>
             <div className="luxury-divider" />
           </div>
