@@ -1,0 +1,215 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-primary: #0B0B0B;
+  --bg-secondary: #161616;
+  --gold: #C9A96E;
+  --bronze: #A37A42;
+  --text: #F5F4EF;
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+html {
+  background-color: #0B0B0B;
+}
+
+body {
+  background-color: #0B0B0B;
+  color: #F5F4EF;
+  font-family: 'Manrope', 'Inter', sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-display {
+  font-family: 'Cormorant Garamond', 'Playfair Display', serif;
+}
+
+.font-body {
+  font-family: 'Manrope', 'Inter', sans-serif;
+}
+
+/* Gold gradient text */
+.gold-text {
+  background: linear-gradient(135deg, #C9A96E 0%, #e8c98a 40%, #A37A42 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Luxury divider */
+.luxury-divider {
+  width: 60px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #C9A96E, transparent);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: #0B0B0B;
+}
+::-webkit-scrollbar-thumb {
+  background: #C9A96E;
+  border-radius: 2px;
+}
+
+/* Selection */
+::selection {
+  background: rgba(201, 169, 110, 0.3);
+  color: #F5F4EF;
+}
+
+/* Glassmorphism */
+.glass {
+  background: rgba(11, 11, 11, 0.7);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(201, 169, 110, 0.15);
+}
+
+/* Image hover zoom */
+.img-zoom {
+  overflow: hidden;
+}
+.img-zoom img {
+  transition: transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+.img-zoom:hover img {
+  transform: scale(1.06);
+}
+
+/* Gold border */
+.gold-border {
+  border: 1px solid rgba(201, 169, 110, 0.3);
+}
+
+/* Nav link */
+.nav-link {
+  font-family: 'Manrope', sans-serif;
+  font-size: 0.6875rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(245, 244, 239, 0.7);
+  transition: color 0.3s ease;
+  position: relative;
+}
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background: #C9A96E;
+  transition: width 0.3s ease;
+}
+.nav-link:hover {
+  color: #C9A96E;
+}
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* Service card */
+.service-card {
+  background: linear-gradient(135deg, #161616 0%, #0f0f0f 100%);
+  border: 1px solid rgba(201, 169, 110, 0.1);
+  transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+.service-card:hover {
+  border-color: rgba(201, 169, 110, 0.4);
+  transform: translateY(-4px);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5), 0 0 30px rgba(201, 169, 110, 0.05);
+}
+
+/* Masonry */
+.masonry {
+  columns: 3;
+  column-gap: 16px;
+}
+@media (max-width: 1024px) {
+  .masonry {
+    columns: 2;
+  }
+}
+@media (max-width: 640px) {
+  .masonry {
+    columns: 1;
+  }
+}
+.masonry-item {
+  break-inside: avoid;
+  margin-bottom: 16px;
+}
+
+/* Input */
+.luxury-input {
+  background: rgba(22, 22, 22, 0.8);
+  border: 1px solid rgba(201, 169, 110, 0.2);
+  color: #F5F4EF;
+  font-family: 'Manrope', sans-serif;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  outline: none;
+}
+.luxury-input:focus {
+  border-color: rgba(201, 169, 110, 0.6);
+  box-shadow: 0 0 0 1px rgba(201, 169, 110, 0.15);
+}
+.luxury-input::placeholder {
+  color: rgba(245, 244, 239, 0.3);
+}
+
+/* Gold button */
+.btn-gold {
+  background: linear-gradient(135deg, #C9A96E 0%, #A37A42 100%);
+  color: #0B0B0B;
+  font-family: 'Manrope', sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+.btn-gold::before {
+  content: '';
+  position: absolute;
+  top: 0; left: -100%;
+  width: 100%; height: 100%;
+  background: linear-gradient(135deg, #e8c98a 0%, #C9A96E 100%);
+  transition: left 0.4s ease;
+}
+.btn-gold:hover::before {
+  left: 0;
+}
+.btn-gold span {
+  position: relative;
+  z-index: 1;
+}
+
+/* Outline button */
+.btn-outline {
+  border: 1px solid rgba(201, 169, 110, 0.5);
+  color: #C9A96E;
+  font-family: 'Manrope', sans-serif;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  transition: all 0.3s ease;
+}
+.btn-outline:hover {
+  background: rgba(201, 169, 110, 0.1);
+  border-color: #C9A96E;
+}
