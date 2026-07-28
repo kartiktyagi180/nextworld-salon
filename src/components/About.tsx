@@ -50,7 +50,7 @@ export default function About() {
               </span>
             </div>
             <h2 className="font-display text-[#F5F4EF] italic mb-8 leading-[1.05]" style={{ fontSize: 'clamp(2.5rem, 5vw, 4.5rem)' }}>
-              Luxury Meets <span className="gold-text">Perfection</span>
+              Professional Hair, Skin & Beauty Services in <span className="gold-text">Vikaspuri</span>
             </h2>
             <div className="space-y-6 text-[#F5F4EF]/70 font-body font-light leading-[1.8] text-[0.95rem]">
               <p>
